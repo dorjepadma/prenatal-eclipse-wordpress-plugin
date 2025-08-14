@@ -1,0 +1,176 @@
+#prenatal-eclipse-calculator {
+    max-width: 600px;
+    margin: 20px 0;
+    font-family: Arial, sans-serif;
+}
+
+.form-section {
+    margin-bottom: 25px;
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    background-color: #f9f9f9;
+}
+
+.form-section h4 {
+    margin-top: 0;
+    margin-bottom: 15px;
+    color: #333;
+    border-bottom: 2px solid #007cba;
+    padding-bottom: 5px;
+}
+
+.form-row {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.form-group {
+    margin-bottom: 15px;
+    flex: 1;
+    min-width: 150px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: #555;
+}
+
+.form-group input,
+.form-group select {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 3px;
+    font-size: 14px;
+    box-sizing: border-box;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+    border-color: #007cba;
+    outline: none;
+    box-shadow: 0 0 5px rgba(0, 124, 186, 0.3);
+}
+
+#calculate-btn {
+    background-color: #007cba;
+    color: white;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+    width: 100%;
+    transition: background-color 0.3s;
+}
+
+#calculate-btn:hover {
+    background-color: #005a87;
+}
+
+#calculate-btn:disabled {
+    background-color: #ccc;
+    cursor: not-allowed;
+}
+
+#loading {
+    text-align: center;
+    padding: 20px;
+    color: #666;
+}
+
+#results {
+    margin-top: 20px;
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    background-color: #f0f8ff;
+}
+
+.result-section {
+    margin-bottom: 20px;
+}
+
+.result-section h4 {
+    color: #007cba;
+    margin-bottom: 10px;
+    border-bottom: 1px solid #007cba;
+    padding-bottom: 5px;
+}
+
+/* Special styling for eclipse sections */
+.solar-eclipse {
+    background-color: #fff9e6;
+    border-left: 4px solid #ff9500;
+    padding-left: 15px;
+}
+
+.solar-eclipse h4 {
+    color: #ff9500;
+    border-bottom-color: #ff9500;
+}
+
+.lunar-eclipse {
+    background-color: #f0f4ff;
+    border-left: 4px solid #4a90e2;
+    padding-left: 15px;
+}
+
+.lunar-eclipse h4 {
+    color: #4a90e2;
+    border-bottom-color: #4a90e2;
+}
+
+.result-item {
+    margin-bottom: 8px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.result-label {
+    font-weight: bold;
+    color: #555;
+}
+
+.result-value {
+    color: #333;
+}
+
+.error {
+    background-color: #ffe6e6;
+    border: 1px solid #ff9999;
+    color: #cc0000;
+    padding: 10px;
+    border-radius: 5px;
+    margin-top: 10px;
+}
+
+/* Responsive design for mobile devices */
+@media (max-width: 768px) {
+    #prenatal-eclipse-calculator {
+        max-width: 100%;
+        margin: 10px 0;
+    }
+    
+    .form-row {
+        flex-direction: column;
+        gap: 0;
+    }
+    
+    .form-group {
+        min-width: 100%;
+    }
+    
+    .result-item {
+        flex-direction: column;
+    }
+    
+    .result-label {
+        margin-bottom: 2px;
+    }
+}
